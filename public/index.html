@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIPEMANDU Mlandingan — Pelaporan &amp; Pengaduan Masyarakat Kecamatan Mlandingan</title>
+    <meta
+      name="description"
+      content="Portal resmi pelaporan, pengaduan masyarakat, pelacakan status tiket, dan asisten chatbot otomatis Si Mandu Kecamatan Mlandingan, Kabupaten Situbondo."
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <!-- Top Info Strip -->
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <div class="topbar-left">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Pemerintah Kecamatan Mlandingan • Kabupaten Situbondo, Jawa Timur</span>
+        </div>
+        <div class="topbar-right">
+          <span>Loket: Sen–Kam 07.30–15.30 • Jum 07.30–14.30 WIB</span>
+          <span class="topbar-sep">|</span>
+          <span class="badge-24h">Si Mandu 24 Jam</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a href="#beranda" class="brand" data-nav="beranda" aria-label="Beranda SIPEMANDU Mlandingan">
+          <div class="brand-emblem" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="38" height="38" fill="none">
+              <path
+                d="M20 2.5L34 7.8V19.6C34 28.4 27.9 34.9 20 37.5C12.1 34.9 6 28.4 6 19.6V7.8L20 2.5Z"
+                fill="#0A5C4A"
+                stroke="#E5B94C"
+                stroke-width="1.8"
+              />
+              <path
+                d="M12.5 23.5C15 19.5 17.5 17.5 20 17.5C22.5 17.5 25 19.5 27.5 23.5"
+                stroke="#FFFFFF"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+              <path d="M10.5 26.5H29.5" stroke="#E5B94C" stroke-width="2" stroke-linecap="round" />
+              <circle cx="20" cy="13.5" r="3" fill="#E5B94C" />
+              <path d="M16 30.5L20 28.5L24 30.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="brand-text">
+            <strong>SIPEMANDU <span>Mlandingan</span></strong>
+            <small>Layanan Pengaduan &amp; Chatbot Terpadu</small>
+          </div>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Navigasi utama">
+          <button type="button" class="nav-link active" data-nav="beranda">Beranda</button>
+          <button type="button" class="nav-link" data-nav="lapor">Buat Laporan</button>
+          <button type="button" class="nav-link" data-nav="lacak">Lacak Status</button>
+          <button type="button" class="nav-link" data-nav="chatbot">
+            <span class="nav-dot" aria-hidden="true"></span>
+            Chatbot Layanan
+          </button>
+          <button type="button" class="nav-link nav-admin-btn" data-nav="admin">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            Panel Petugas
+          </button>
+        </nav>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="nav-mobile" id="mobileNav" aria-label="Navigasi seluler" hidden>
+        <button type="button" class="nav-link active" data-nav="beranda">Beranda</button>
+        <button type="button" class="nav-link" data-nav="lapor">Buat Laporan</button>
+        <button type="button" class="nav-link" data-nav="lacak">Lacak Status</button>
+        <button type="button" class="nav-link" data-nav="chatbot">Chatbot Layanan (Si Mandu)</button>
+        <button type="button" class="nav-link" data-nav="admin">Panel Petugas</button>
+      </nav>
+    </header>
+
+    <main id="mainContent">
+      <!-- ==================== VIEW: BERANDA ==================== -->
+      <section class="view active" id="view-beranda" data-view="beranda">
+        <!-- Hero -->
+        <div class="hero">
+          <div class="hero-pattern" aria-hidden="true"></div>
+          <div class="container hero-inner">
+            <div class="hero-copy">
+              <div class="hero-eyebrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+                Portal Resmi Aspirasi &amp; Pengaduan Warga
+              </div>
+              <h1>Suara Warga Mlandingan, <span>Respon Cepat &amp; Transparan</span></h1>
+              <p class="hero-desc">
+                Sampaikan pengaduan infrastruktur, kebersihan, administrasi kependudukan, bansos, hingga aspirasi desa di
+                seluruh <strong>7 desa Kecamatan Mlandingan</strong>. Dilengkapi asisten otomatis
+                <strong>Si Mandu</strong> 24 jam untuk melapor dan cek tiket secara instan.
+              </p>
+              <div class="hero-actions">
+                <button type="button" class="btn btn-amber btn-lg" data-nav="lapor">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                  Buat Laporan Baru
+                </button>
+                <button type="button" class="btn btn-hero-ghost btn-lg" data-nav="lacak">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.3-4.3" />
+                  </svg>
+                  Lacak Kode Tiket
+                </button>
+                <button type="button" class="btn btn-hero-soft btn-lg" id="heroOpenChatBtn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                  </svg>
+                  Tanya Si Mandu
+                </button>
+              </div>
+            </div>
+
+            <!-- Hero Quick Track Card -->
+            <div class="hero-card">
+              <div class="hero-card-header">
+                <h3>Lacak Cepat Pengaduan</h3>
+                <p>Masukkan kode tiket yang diterima saat melapor</p>
+              </div>
+              <form id="heroQuickTrackForm" class="quick-track-form">
+                <label for="heroTicketInput" class="sr-only">Kode tiket laporan</label>
+                <input
+                  type="text"
+                  id="heroTicketInput"
+                  placeholder="Contoh: MLD-2026-0101"
+                  autocomplete="off"
+                  spellcheck="false"
+                />
+                <button type="submit" class="btn btn-primary btn-block">Cek Status Sekarang</button>
+              </form>
+              <div class="quick-chips-row">
+                <span class="quick-label">Contoh tiket:</span>
+                <button type="button" class="ticket-chip" data-track-sample="MLD-2026-0101">MLD-2026-0101</button>
+                <button type="button" class="ticket-chip" data-track-sample="MLD-2026-0102">MLD-2026-0102</button>
+              </div>
+              <div class="hero-card-divider"></div>
+              <div class="hero-mini-bot">
+                <div class="bot-avatar-sm" aria-hidden="true">SM</div>
+                <div>
+                  <strong>Butuh panduan KTP-el / KK / SKTM?</strong>
+                  <p>Tanyakan langsung pada Si Mandu — dijawab otomatis tanpa antre.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Stats Strip -->
+        <div class="container stats-strip-wrap">
+          <div class="stats-strip" id="homeStatsStrip">
+            <div class="stat-item">
+              <span class="stat-value" id="statTotal">—</span>
+              <span class="stat-label">Total Laporan Masuk</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value text-amber" id="statProgress">—</span>
+              <span class="stat-label">Sedang Diverifikasi / Diproses</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value text-emerald" id="statCompleted">—</span>
+              <span class="stat-label">Selesai Ditangani</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value" id="statRating">—</span>
+              <span class="stat-label">Indeks Kepuasan Warga</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Step Flow -->
+        <section class="section container">
+          <div class="section-head">
+            <span class="section-tag">Alur Pengaduan</span>
+            <h2>Tiga Langkah Mudah Melapor</h2>
+            <p>Proses transparan dari laporan dikirim hingga selesai ditindaklanjuti petugas.</p>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card">
+              <div class="step-num">01</div>
+              <h3>Sampaikan Laporan</h3>
+              <p>
+                Isi formulir singkat atau mengobrol dengan <strong>Si Mandu</strong>. Lampirkan foto lokasi dan pilih mode
+                <strong>Anonim</strong> jika diperlukan.
+              </p>
+            </article>
+            <article class="step-card">
+              <div class="step-num">02</div>
+              <h3>Verifikasi &amp; Tindak Lanjut</h3>
+              <p>
+                Petugas Kecamatan Mlandingan memverifikasi laporan dan berkoordinasi dengan perangkat desa atau OPD
+                Kabupaten Situbondo terkait.
+              </p>
+            </article>
+            <article class="step-card">
+              <div class="step-num">03</div>
+              <h3>Pantau &amp; Beri Penilaian</h3>
+              <p>
+                Lacak progres kapan saja melalui kode tiket <code>MLD-2026-XXXX</code>, baca catatan resmi petugas, dan
+                berikan rating kepuasan.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="section section-tinted">
+          <div class="container">
+            <div class="section-head">
+              <span class="section-tag">Cakupan Layanan</span>
+              <h2>Kategori Pengaduan &amp; Aspirasi</h2>
+              <p>Pilih kategori di bawah untuk langsung membuka formulir pelaporan yang sesuai.</p>
+            </div>
+            <div class="category-grid" id="homeCategoryGrid"></div>
+          </div>
+        </section>
+
+        <!-- Public Feed + Village Breakdown -->
+        <section class="section container">
+          <div class="home-split">
+            <div class="home-feed-col">
+              <div class="section-head section-head-row">
+                <div>
+                  <span class="section-tag">Transparansi Publik</span>
+                  <h2>Laporan Publik Terbaru</h2>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" data-nav="lacak">Lihat Semua Laporan</button>
+              </div>
+              <div class="report-card-list" id="homeRecentList"></div>
+            </div>
+
+            <aside class="home-side-col">
+              <div class="panel-card">
+                <div class="panel-head">
+                  <h3>Sebaran Laporan 7 Desa</h3>
+                  <span class="subtle-pill">Kec. Mlandingan</span>
+                </div>
+                <p class="panel-sub">Klik nama desa untuk memfilter laporan publik dari wilayah tersebut.</p>
+                <div id="homeVillageBars" class="village-bars"></div>
+              </div>
+
+              <div class="panel-card bot-promo-card">
+                <div class="bot-promo-badge">Layanan Otomatis 24/7</div>
+                <h3>Kenalan dengan Si Mandu</h3>
+                <p>
+                  Tidak sempat mengisi formulir panjang? Ketik keluhan Anda di Chatbot <strong>Si Mandu</strong> —
+                  sistem akan memandu langkah demi langkah hingga tiket terbit otomatis.
+                </p>
+                <ul class="bot-promo-list">
+                  <li>Cek status tiket instan</li>
+                  <li>Info syarat KTP-el, KK, SKTM, SKU &amp; Bansos</li>
+                  <li>Kirim laporan langsung lewat percakapan</li>
+                </ul>
+                <button type="button" class="btn btn-primary btn-block" data-nav="chatbot">
+                  Buka Chatbot Si Mandu
+                </button>
+              </div>
+            </aside>
+          </div>
+        </section>
+      </section>
+
+      <!-- ==================== VIEW: BUAT LAPORAN ==================== -->
+      <section class="view" id="view-lapor" data-view="lapor">
+        <div class="page-banner">
+          <div class="container">
+            <span class="section-tag section-tag-light">Formulir Resmi Warga</span>
+            <h1>Buat Laporan &amp; Pengaduan Baru</h1>
+            <p>Lengkapi detail laporan secara jelas agar petugas Kecamatan Mlandingan dapat menindaklanjuti lebih cepat.</p>
+          </div>
+        </div>
+
+        <div class="container section-tight">
+          <div class="form-layout">
+            <div class="panel-card form-card" id="reportFormCard">
+              <form id="reportForm" novalidate>
+                <div class="form-row-top">
+                  <div>
+                    <h2>Detail Pengaduan</h2>
+                    <p class="muted">Kolom bertanda <span class="req">*</span> wajib diisi.</p>
+                  </div>
+                  <div class="privacy-toggles">
+                    <label class="switch-pill">
+                      <input type="checkbox" id="repAnonymous" />
+                      <span>Kirim sebagai Anonim</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="form-grid">
+                  <div class="field field-full">
+                    <label for="repTitle">Judul Laporan <span class="req">*</span></label>
+                    <input
+                      type="text"
+                      id="repTitle"
+                      placeholder="Contoh: Jalan berlubang di pertigaan pasar desa"
+                      maxlength="140"
+                      required
+                    />
+                  </div>
+
+                  <div class="field">
+                    <label for="repCategory">Kategori Pengaduan <span class="req">*</span></label>
+                    <select id="repCategory" required>
+                      <option value="">-- Pilih Kategori --</option>
+                    </select>
+                  </div>
+
+                  <div class="field">
+                    <label for="repVillage">Desa / Wilayah <span class="req">*</span></label>
+                    <select id="repVillage" required>
+                      <option value="">-- Pilih Desa --</option>
+                    </select>
+                  </div>
+
+                  <div class="field field-full">
+                    <label for="repLocation">Lokasi Spesifik / Patokan <span class="req">*</span></label>
+                    <input
+                      type="text"
+                      id="repLocation"
+                      placeholder="Contoh: Dusun Krajan RT 02 / RW 01, dekat jembatan timur balai desa"
+                      maxlength="200"
+                      required
+                    />
+                  </div>
+
+                  <div class="field">
+                    <label for="repPriority">Tingkat Urgensi</label>
+                    <select id="repPriority">
+                      <option value="">Otomatis (dideteksi sistem)</option>
+                      <option value="Rendah">Rendah — Saran / Aspirasi</option>
+                      <option value="Sedang">Sedang — Perlu Penanganan Rutin</option>
+                      <option value="Tinggi">Tinggi — Mengganggu Warga</option>
+                      <option value="Darurat">Darurat — Berisiko Bahaya</option>
+                    </select>
+                  </div>
+
+                  <div class="field">
+                    <label for="repVisibility">Visibilitas Laporan</label>
+                    <select id="repVisibility">
+                      <option value="publik">Publik (tampil di portal dengan nama disamarkan)</option>
+                      <option value="rahasia">Rahasia (hanya dapat dilihat petugas &amp; pemilik kode tiket)</option>
+                    </select>
+                  </div>
+
+                  <div class="field field-full">
+                    <label for="repDescription">Uraian Lengkap Laporan <span class="req">*</span></label>
+                    <textarea
+                      id="repDescription"
+                      rows="4"
+                      placeholder="Jelaskan kronologi, kondisi di lapangan, sejak kapan terjadi, serta dampaknya bagi masyarakat..."
+                      maxlength="2000"
+                      required
+                    ></textarea>
+                    <div class="field-hint">
+                      <span>Minimal 10 karakter</span>
+                      <span id="descCharCount">0 / 2000</span>
+                    </div>
+                  </div>
+
+                  <!-- Reporter identity -->
+                  <div class="field-group-divider field-full">
+                    <h3>Identitas Pelapor</h3>
+                    <p class="muted" id="identityNote">
+                      Nomor HP hanya dapat dilihat oleh petugas resmi untuk keperluan konfirmasi tindak lanjut.
+                    </p>
+                  </div>
+
+                  <div class="field" id="reporterNameField">
+                    <label for="repName">Nama Lengkap Pelapor</label>
+                    <input type="text" id="repName" placeholder="Contoh: Budi Santoso" maxlength="80" />
+                  </div>
+
+                  <div class="field" id="reporterPhoneField">
+                    <label for="repPhone">No. HP / WhatsApp (Opsional)</label>
+                    <input type="tel" id="repPhone" placeholder="Contoh: 081234567890" maxlength="25" />
+                  </div>
+
+                  <!-- Photo upload -->
+                  <div class="field field-full">
+                    <label for="repImage">Foto Bukti Pendukung (Opsional)</label>
+                    <div class="upload-zone" id="uploadZone">
+                      <input type="file" id="repImage" accept="image/png,image/jpeg,image/webp" hidden />
+                      <div id="uploadPlaceholder" class="upload-placeholder">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                          <rect x="3" y="3" width="18" height="18" rx="2" />
+                          <circle cx="8.5" cy="8.5" r="1.5" />
+                          <path d="m21 15-5-5L5 21" />
+                        </svg>
+                        <p><strong>Klik untuk unggah foto</strong> atau seret gambar ke sini</p>
+                        <small>Format JPG, PNG, atau WebP (maksimal 3 MB)</small>
+                      </div>
+                      <div id="uploadPreview" class="upload-preview" hidden>
+                        <img id="uploadPreviewImg" alt="Pratinjau foto bukti" />
+                        <button type="button" class="btn btn-outline btn-sm" id="removeImageBtn">Hapus Foto</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-error" id="reportFormError" role="alert" hidden></div>
+
+                <div class="form-actions">
+                  <button type="reset" class="btn btn-outline">Bersihkan Form</button>
+                  <button type="submit" class="btn btn-primary btn-lg" id="submitReportBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <path d="m22 2-7 20-4-9-9-4Z" />
+                      <path d="M22 2 11 13" />
+                    </svg>
+                    Kirim Laporan Resmi
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Success Receipt -->
+            <div class="panel-card success-card" id="reportSuccessCard" hidden>
+              <div class="success-icon" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                  <path d="M20 6 9 17l-5-5" />
+                </svg>
+              </div>
+              <h2>Laporan Berhasil Dikirim!</h2>
+              <p class="muted">
+                Terima kasih telah berpartisipasi membangun Kecamatan Mlandingan. Simpan kode tiket di bawah ini untuk
+                melacak proses penanganan.
+              </p>
+              <div class="ticket-receipt" id="ticketReceiptBox">
+                <span class="receipt-label">Kode Tiket Pengaduan Anda</span>
+                <div class="receipt-code" id="createdTicketCode">MLD-2026-0000</div>
+                <div class="receipt-meta" id="createdTicketMeta"></div>
+              </div>
+              <div class="success-actions">
+                <button type="button" class="btn btn-primary" id="copyCreatedTicketBtn">Salin Kode Tiket</button>
+                <button type="button" class="btn btn-outline" id="trackCreatedTicketBtn">Lacak Tiket Ini</button>
+                <button type="button" class="btn btn-outline" id="printReceiptBtn">Cetak Bukti</button>
+                <button type="button" class="btn btn-ghost" id="newAnotherReportBtn">Buat Laporan Lain</button>
+              </div>
+            </div>
+
+            <!-- Helpful sidebar -->
+            <aside class="form-sidebar">
+              <div class="panel-card info-box">
+                <h3>Tips Agar Laporan Cepat Ditangani</h3>
+                <ul class="check-list">
+                  <li>Tuliskan lokasi sedetail mungkin (nama dusun, RT/RW, atau patokan dekat jalan/bangunan).</li>
+                  <li>Lampirkan foto kondisi terkini bila tersedia agar petugas mudah menilai urgensi.</li>
+                  <li>Gunakan bahasa yang santun, jelas, dan berdasarkan fakta di lapangan.</li>
+                  <li>Untuk kondisi mengancam jiwa, segera hubungi layanan darurat nasional <strong>112</strong>.</li>
+                </ul>
+              </div>
+              <div class="panel-card info-box info-box-emerald">
+                <h3>Lebih Mudah Lewat Chat?</h3>
+                <p>
+                  Gunakan asisten otomatis <strong>Si Mandu</strong> untuk mengirim laporan melalui percakapan santai
+                  yang terpandu satu per satu.
+                </p>
+                <button type="button" class="btn btn-primary btn-block" data-nav="chatbot">
+                  Lapor via Chatbot
+                </button>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: LACAK STATUS ==================== -->
+      <section class="view" id="view-lacak" data-view="lacak">
+        <div class="page-banner">
+          <div class="container">
+            <span class="section-tag section-tag-light">Transparansi &amp; Pelacakan</span>
+            <h1>Lacak Status &amp; Laporan Publik</h1>
+            <p>Cari progres tiket pengaduan Anda secara real-time atau jelajahi aspirasi warga dari 7 desa.</p>
+          </div>
+        </div>
+
+        <div class="container section-tight">
+          <!-- Exact Ticket Search -->
+          <div class="panel-card track-search-card">
+            <form id="exactTrackForm" class="exact-track-form">
+              <div class="exact-track-input-wrap">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                </svg>
+                <input
+                  type="text"
+                  id="exactTicketInput"
+                  placeholder="Masukkan kode tiket lengkap (contoh: MLD-2026-0101)"
+                  autocomplete="off"
+                />
+              </div>
+              <button type="submit" class="btn btn-primary">Lacak Kode Tiket</button>
+            </form>
+            <div class="quick-chips-row">
+              <span class="quick-label">Coba lacak:</span>
+              <button type="button" class="ticket-chip" data-track-sample="MLD-2026-0101">MLD-2026-0101 (Diproses)</button>
+              <button type="button" class="ticket-chip" data-track-sample="MLD-2026-0102">MLD-2026-0102 (Selesai)</button>
+              <button type="button" class="ticket-chip" data-track-sample="MLD-2026-0103">MLD-2026-0103 (Chatbot)</button>
+            </div>
+          </div>
+
+          <!-- Highlighted Exact Track Result -->
+          <div id="exactTrackResult" hidden></div>
+
+          <!-- Filter Public Feed -->
+          <div class="panel-card filter-bar">
+            <div class="filter-field filter-grow">
+              <label for="pubFilterQ">Kata Kunci</label>
+              <input type="search" id="pubFilterQ" placeholder="Cari judul, lokasi, atau desa..." />
+            </div>
+            <div class="filter-field">
+              <label for="pubFilterVillage">Desa</label>
+              <select id="pubFilterVillage">
+                <option value="">Semua Desa</option>
+              </select>
+            </div>
+            <div class="filter-field">
+              <label for="pubFilterCategory">Kategori</label>
+              <select id="pubFilterCategory">
+                <option value="">Semua Kategori</option>
+              </select>
+            </div>
+            <div class="filter-field">
+              <label for="pubFilterStatus">Status</label>
+              <select id="pubFilterStatus">
+                <option value="">Semua Status</option>
+              </select>
+            </div>
+            <div class="filter-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="pubFilterResetBtn">Reset</button>
+            </div>
+          </div>
+
+          <div class="results-meta">
+            <span id="publicResultsCount">Memuat laporan...</span>
+          </div>
+          <div class="public-reports-grid" id="publicReportsGrid"></div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: CHATBOT LAYANAN ==================== -->
+      <section class="view" id="view-chatbot" data-view="chatbot">
+        <div class="container section-tight">
+          <div class="chatbot-page-layout">
+            <aside class="chatbot-info-panel panel-card">
+              <div class="bot-hero-badge">
+                <div class="bot-avatar-lg" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 8V4H8" />
+                    <rect width="16" height="12" x="4" y="8" rx="2" />
+                    <path d="M2 14h2M20 14h2M15 13v2M9 13v2" />
+                  </svg>
+                </div>
+                <div>
+                  <h2>Si Mandu</h2>
+                  <p class="online-status"><span class="pulse-dot"></span> Aktif Otomatis 24 Jam</p>
+                </div>
+              </div>
+              <p class="muted">
+                Asisten layanan otomatis resmi Kecamatan Mlandingan untuk membantu warga memperoleh informasi layanan,
+                mengecek kode tiket, dan mengirimkan pengaduan secara terpandu.
+              </p>
+
+              <div class="bot-capabilities">
+                <h4>Topik Cepat</h4>
+                <button type="button" class="cap-btn" data-chat-prompt="Buat laporan pengaduan">
+                  <strong>Buat Laporan Baru</strong>
+                  <span>Panduan langkah demi langkah lewat chat</span>
+                </button>
+                <button type="button" class="cap-btn" data-chat-prompt="Cek status MLD-2026-0101">
+                  <strong>Cek Tiket Contoh</strong>
+                  <span>Lihat status terkini MLD-2026-0101</span>
+                </button>
+                <button type="button" class="cap-btn" data-chat-prompt="Syarat buat KTP-el dan KK">
+                  <strong>Persyaratan KTP-el &amp; KK</strong>
+                  <span>Dokumen &amp; info layanan jemput bola</span>
+                </button>
+                <button type="button" class="cap-btn" data-chat-prompt="Syarat SKTM dan surat usaha">
+                  <strong>SKTM &amp; Surat Usaha</strong>
+                  <span>Pengantar desa &amp; estimasi waktu</span>
+                </button>
+                <button type="button" class="cap-btn" data-chat-prompt="Informasi bansos PKH dan BLT">
+                  <strong>Informasi Bansos &amp; DTKS</strong>
+                  <span>Alur pendaftaran dan verifikasi</span>
+                </button>
+                <button type="button" class="cap-btn" data-chat-prompt="Jam layanan kantor kecamatan">
+                  <strong>Jam Buka &amp; Alamat Kantor</strong>
+                  <span>Jl. Trebungan No. 03, Mlandingan Kulon</span>
+                </button>
+                <button type="button" class="cap-btn" data-chat-prompt="Statistik laporan">
+                  <strong>Ringkasan Statistik</strong>
+                  <span>Rekap laporan aktif &amp; selesai</span>
+                </button>
+              </div>
+            </aside>
+
+            <div class="panel-card chat-shell chat-shell-full" id="pageChatShell">
+              <div class="chat-header">
+                <div class="chat-header-info">
+                  <div class="bot-avatar-sm">SM</div>
+                  <div>
+                    <strong>Si Mandu — Layanan Otomatis Kecamatan Mlandingan</strong>
+                    <small>Tanyakan layanan, ketik kode tiket, atau ketik "lapor jalan rusak"</small>
+                  </div>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" id="pageChatResetBtn">Hapus Riwayat</button>
+              </div>
+              <div class="chat-messages" id="pageChatMessages" role="log" aria-live="polite"></div>
+              <form class="chat-composer" id="pageChatForm">
+                <input
+                  type="text"
+                  id="pageChatInput"
+                  placeholder="Ketik pesan Anda... (contoh: Cek status MLD-2026-0101)"
+                  autocomplete="off"
+                />
+                <button type="submit" class="btn btn-primary" aria-label="Kirim pesan">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="m22 2-7 20-4-9-9-4Z" />
+                    <path d="M22 2 11 13" />
+                  </svg>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== VIEW: PANEL PETUGAS ==================== -->
+      <section class="view" id="view-admin" data-view="admin">
+        <!-- Login View -->
+        <div class="container section-tight" id="adminLoginWrap">
+          <div class="panel-card login-card">
+            <div class="login-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <h1>Masuk Panel Petugas</h1>
+            <p class="muted">Akses khusus petugas Kecamatan Mlandingan untuk verifikasi, tindak lanjut, dan analisis data pengaduan.</p>
+
+            <form id="adminLoginForm">
+              <div class="field">
+                <label for="loginUsername">Username</label>
+                <input type="text" id="loginUsername" autocomplete="username" placeholder="admin" required />
+              </div>
+              <div class="field">
+                <label for="loginPassword">Kata Sandi</label>
+                <input type="password" id="loginPassword" autocomplete="current-password" placeholder="••••••••" required />
+              </div>
+              <div class="form-error" id="loginError" role="alert" hidden></div>
+              <button type="submit" class="btn btn-primary btn-block btn-lg">Masuk ke Dashboard</button>
+            </form>
+
+            <div class="demo-credentials">
+              <strong>Akun Demo Pengujian:</strong>
+              <div>Admin: <code>admin</code> / <code>mlandingan2026</code></div>
+              <div>Verifikator: <code>sekcam</code> / <code>verifikator2026</code></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Authenticated Dashboard -->
+        <div class="container section-tight" id="adminDashboardWrap" hidden>
+          <div class="admin-top-bar">
+            <div>
+              <span class="section-tag">Dashboard Internal</span>
+              <h1>Manajemen Pengaduan Kecamatan Mlandingan</h1>
+              <p class="muted" id="adminWelcomeText">Masuk sebagai Petugas</p>
+            </div>
+            <div class="admin-top-actions">
+              <a href="/api/admin/export.csv" class="btn btn-outline btn-sm" id="exportCsvBtn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                Ekspor CSV
+              </a>
+              <button type="button" class="btn btn-outline btn-sm" id="adminRefreshBtn">Muat Ulang</button>
+              <button type="button" class="btn btn-danger-outline btn-sm" id="adminLogoutBtn">Keluar</button>
+            </div>
+          </div>
+
+          <div class="admin-kpi-grid" id="adminKpiGrid"></div>
+
+          <!-- Sub-tabs inside Admin -->
+          <div class="subtabs">
+            <button type="button" class="subtab active" data-admin-tab="reports">Daftar Laporan</button>
+            <button type="button" class="subtab" data-admin-tab="analytics">Grafik &amp; Analitik</button>
+            <button type="button" class="subtab" data-admin-tab="chatbot-logs">Log Chatbot Si Mandu</button>
+          </div>
+
+          <!-- Tab: Reports Table -->
+          <div id="adminTab-reports">
+            <div class="panel-card filter-bar">
+              <div class="filter-field filter-grow">
+                <label for="admFilterQ">Cari Tiket / Pelapor / Lokasi</label>
+                <input type="search" id="admFilterQ" placeholder="Ketik kata kunci..." />
+              </div>
+              <div class="filter-field">
+                <label for="admFilterStatus">Status</label>
+                <select id="admFilterStatus"><option value="">Semua</option></select>
+              </div>
+              <div class="filter-field">
+                <label for="admFilterVillage">Desa</label>
+                <select id="admFilterVillage"><option value="">Semua</option></select>
+              </div>
+              <div class="filter-field">
+                <label for="admFilterPriority">Prioritas</label>
+                <select id="admFilterPriority"><option value="">Semua</option></select>
+              </div>
+            </div>
+
+            <div class="panel-card table-card">
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Kode Tiket</th>
+                      <th>Laporan &amp; Lokasi</th>
+                      <th>Kategori</th>
+                      <th>Desa</th>
+                      <th>Prioritas</th>
+                      <th>Status</th>
+                      <th>Sumber</th>
+                      <th>Aksi</th>
+                    </tr>
+                  </thead>
+                  <tbody id="adminReportsTbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab: Analytics -->
+          <div id="adminTab-analytics" hidden>
+            <div class="analytics-grid">
+              <div class="panel-card">
+                <h3>Distribusi Status Penanganan</h3>
+                <div id="chartStatusDonut" class="chart-box"></div>
+              </div>
+              <div class="panel-card">
+                <h3>Laporan per Kategori</h3>
+                <div id="chartCategoryBars" class="chart-box"></div>
+              </div>
+              <div class="panel-card analytics-span-2">
+                <h3>Sebaran Laporan Berdasarkan 7 Desa di Kecamatan Mlandingan</h3>
+                <div id="chartVillageCols" class="chart-box"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tab: Chatbot Logs -->
+          <div id="adminTab-chatbot-logs" hidden>
+            <div class="analytics-grid">
+              <div class="panel-card">
+                <h3>Topik / Intent Paling Sering Ditanyakan</h3>
+                <div id="chatIntentBars" class="chart-box"></div>
+              </div>
+              <div class="panel-card">
+                <h3>Riwayat Interaksi Terakhir</h3>
+                <div class="chat-log-list" id="chatLogsList"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="footer-brand">
+            <strong>SIPEMANDU Mlandingan</strong>
+            <span>Kecamatan Mlandingan, Kabupaten Situbondo</span>
+          </div>
+          <p>
+            Sistem Pelaporan dan Pengaduan Masyarakat Terpadu dengan Fitur Chatbot Layanan Otomatis untuk mendukung
+            pelayanan publik yang transparan, cepat, dan mudah diakses.
+          </p>
+        </div>
+        <div>
+          <h4>Alamat Kantor</h4>
+          <p>Jl. Trebungan No. 03, Mlandingan Kulon<br />Kec. Mlandingan, Kab. Situbondo<br />Jawa Timur 68353</p>
+        </div>
+        <div>
+          <h4>Jam Pelayanan Loket</h4>
+          <p>
+            Senin – Kamis: 07.30 – 15.30 WIB<br />
+            Jumat: 07.30 – 14.30 WIB<br />
+            Portal &amp; Si Mandu: 24 Jam
+          </p>
+        </div>
+        <div>
+          <h4>Panggilan Darurat Nasional</h4>
+          <p>
+            112 — Darurat Terpadu<br />
+            110 — Kepolisian • 113 — Damkar<br />
+            119 — Ambulans / Medis
+          </p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 SIPEMANDU Kecamatan Mlandingan. Data awal bersifat contoh simulasi/demo.</span>
+        <span>Kontak demo: pengaduan@mlandingan.example</span>
+      </div>
+    </footer>
+
+    <!-- Floating Chatbot Widget -->
+    <div class="chat-widget" id="chatWidget">
+      <div class="chat-widget-window" id="chatWidgetWindow" hidden role="dialog" aria-label="Chatbot Si Mandu">
+        <div class="chat-header">
+          <div class="chat-header-info">
+            <div class="bot-avatar-sm">SM</div>
+            <div>
+              <strong>Si Mandu</strong>
+              <small><span class="pulse-dot"></span> Layanan Otomatis Online</small>
+            </div>
+          </div>
+          <div class="chat-header-actions">
+            <button type="button" class="icon-btn" id="widgetResetBtn" title="Mulai ulang chat" aria-label="Mulai ulang chat">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+                <path d="M3 3v5h5" />
+              </svg>
+            </button>
+            <button type="button" class="icon-btn" id="widgetCloseBtn" title="Tutup chat" aria-label="Tutup chat">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M18 6 6 18M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="chat-messages" id="widgetChatMessages" role="log" aria-live="polite"></div>
+        <form class="chat-composer" id="widgetChatForm">
+          <input type="text" id="widgetChatInput" placeholder="Ketik pesan atau kode tiket..." autocomplete="off" />
+          <button type="submit" class="btn btn-primary btn-sm" aria-label="Kirim pesan">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="m22 2-7 20-4-9-9-4Z" />
+              <path d="M22 2 11 13" />
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <button type="button" class="chat-fab" id="chatFab" aria-label="Buka chatbot layanan otomatis Si Mandu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+        </svg>
+        <span class="chat-fab-label">Tanya Si Mandu</span>
+      </button>
+    </div>
+
+    <!-- Modal: Public Report Detail & Feedback -->
+    <div class="modal-backdrop" id="reportModal" hidden role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-header">
+          <div>
+            <span class="ticket-mono" id="reportModalCode">MLD-2026-0000</span>
+            <h2 id="reportModalTitle">Detail Laporan</h2>
+          </div>
+          <button type="button" class="icon-btn" data-close-modal="reportModal" aria-label="Tutup">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <div class="modal-body" id="reportModalBody"></div>
+      </div>
+    </div>
+
+    <!-- Modal: Admin Tindak Lanjut -->
+    <div class="modal-backdrop" id="adminModal" hidden role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-header">
+          <div>
+            <span class="ticket-mono" id="adminModalCode">MLD-2026-0000</span>
+            <h2 id="adminModalTitle">Tindak Lanjut Laporan</h2>
+          </div>
+          <button type="button" class="icon-btn" data-close-modal="adminModal" aria-label="Tutup">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <div class="modal-body" id="adminModalBody"></div>
+      </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>

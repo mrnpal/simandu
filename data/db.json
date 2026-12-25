@@ -1,0 +1,497 @@
+{
+  "meta": {
+    "nextNumber": 111,
+    "createdAt": "2026-12-19T13:06:34.668Z"
+  },
+  "admins": [
+    {
+      "id": "adm-1",
+      "username": "admin",
+      "name": "Petugas Pelayanan Kecamatan Mlandingan",
+      "role": "Admin Kecamatan",
+      "passwordHash": "d05812b9f3a1c1d0f2f4e83e17842f8b:c3860496f17ed28077d7cb6fa4029c1ea8cbe43198dc6635aacb3bafba351d0a9f71038b9ca64718589445a64e33e67565c3f2a5c37a160c2d89c9868a5fb247"
+    },
+    {
+      "id": "adm-2",
+      "username": "sekcam",
+      "name": "Sekretaris Kecamatan (Verifikator)",
+      "role": "Verifikator",
+      "passwordHash": "f8939708edbcd0a41179fa19d586fc6c:9e1bd40d9ef3367b5dfab73410386e3b07375f7ebe985b256470daed57be2b0c8b6ac60e76cb4495e4316004cc583413518ba9bec8d7760ea93084eddfb19186"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-f6fa258748",
+      "ticketCode": "MLD-2026-0110",
+      "title": "lampu mati cok",
+      "category": "Infrastruktur & Jalan",
+      "village": "Alas Bayur",
+      "location": "tr001 rqw111",
+      "description": "sdfishdfhsdhfhsdfhusdhfusdufusdf",
+      "priority": "Sedang",
+      "status": "Selesai",
+      "visibility": "publik",
+      "anonymous": true,
+      "reporterName": "Warga Anonim",
+      "reporterPhone": "",
+      "source": "chatbot",
+      "imageUrl": null,
+      "supportCount": 0,
+      "createdAt": "2026-12-19T13:15:37.834Z",
+      "updatedAt": "2026-12-19T13:20:18.115Z",
+      "timeline": [
+        {
+          "status": "Menunggu",
+          "note": "Laporan diterima melalui Asisten Otomatis Si Mandu.",
+          "actor": "Si Mandu Chatbot",
+          "at": "2026-12-19T13:15:37.834Z"
+        },
+        {
+          "status": "Diverifikasi",
+          "note": "masih proses verifikasi wok",
+          "actor": "Petugas Pelayanan Kecamatan Mlandingan",
+          "at": "2026-12-19T13:17:21.271Z"
+        },
+        {
+          "status": "Selesai",
+          "note": "wes mari",
+          "actor": "Petugas Pelayanan Kecamatan Mlandingan",
+          "at": "2026-12-19T13:20:18.115Z"
+        }
+      ],
+      "feedback": null
+    },
+    {
+      "id": "rep-1",
+      "ticketCode": "MLD-2026-0101",
+      "title": "Jalan berlubang cukup dalam di pertigaan arah pasar",
+      "category": "Infrastruktur & Jalan",
+      "village": "Mlandingan Kulon",
+      "location": "Jl. Raya Trebungan dekat Simpang Tiga Pasar Mlandingan, RT 02 / RW 01",
+      "description": "Terdapat beberapa lubang jalan dengan kedalaman sekitar 12–15 cm yang tertutup air saat hujan sehingga membahayakan pengendara sepeda motor pada malam hari.",
+      "priority": "Tinggi",
+      "status": "Diproses",
+      "visibility": "publik",
+      "anonymous": false,
+      "reporterName": "Hendra Wijaya",
+      "reporterPhone": "081234567801",
+      "source": "web",
+      "imageUrl": null,
+      "supportCount": 25,
+      "createdAt": "2026-12-13T01:25:00.000Z",
+      "updatedAt": "2026-12-17T07:10:00.000Z",
+      "timeline": [
+        {
+          "status": "Menunggu",
+          "note": "Laporan diterima oleh sistem SIPEMANDU Kecamatan Mlandingan.",
+          "actor": "Sistem Otomatis",
+          "at": "2026-12-13T01:25:00.000Z"
+        },
+        {
+          "status": "Diverifikasi",
+          "note": "Tim trantib dan kasi pembangunan telah melakukan survei awal lokasi.",
+          "actor": "Petugas Pelayanan",
+          "at": "2026-12-15T03:15:00.000Z"
+        },
+        {
+          "status": "Diproses",
+          "note": "Usulan penambalan darurat telah diteruskan dan sedang dijadwalkan bersama Dinas PUPP Kabupaten Situbondo.",
+          "actor": "Sekretaris Kecamatan",
+          "at": "2026-12-17T07:10:00.000Z"
+        }
+      ],
+      "feedback": null
+    },
+    {
+      "id": "rep-2",
+      "ticketCode": "MLD-2026-0102",
+      "title": "Lampu penerangan jalan umum (PJU) padam di jalur utama",
+      "category": "Infrastruktur & Jalan",
+      "village": "Selomukti",
+      "location": "Dusun Krajan RT 04 / RW 02 sepanjang 200 meter sebelum balai desa",
+      "description": "Empat titik lampu PJU mati sejak lima hari lalu. Jalur ini ramai dilalui warga dan pelajar pada pagi buta maupun malam hari.",
+      "priority": "Sedang",
+      "status": "Selesai",
+      "visibility": "publik",
+      "anonymous": false,
+      "reporterName": "Siti Aminah",
+      "reporterPhone": "085233445566",
+      "source": "web",
+      "imageUrl": null,
+      "supportCount": 19,
+      "createdAt": "2026-12-07T12:40:00.000Z",
+      "updatedAt": "2026-12-14T04:20:00.000Z",
+      "timeline": [
+        {
+          "status": "Menunggu",
+          "note": "Laporan masuk melalui portal warga.",
+          "actor": "Sistem Otomatis",
+          "at": "2026-12-07T12:40:00.000Z"
+        },
+        {
+          "status": "Diverifikasi",
+          "note": "Dilakukan pendataan nomor tiang PJU bersama perangkat Desa Selomukti.",
+          "actor": "Petugas Pelayanan",
+          "at": "2026-12-09T02:05:00.000Z"
+        },
+        {
+          "status": "Diproses",
+          "note": "Teknisi listrik telah mengganti komponen lampu dan kabel sambungan.",
+          "actor": "Petugas Teknis",
+          "at": "2026-12-13T08:30:00.000Z"
+        },
+        {
+          "status": "Selesai",
+          "note": "Keempat titik lampu PJU sudah menyala normal kembali. Terima kasih atas laporannya.",
+          "actor": "Petugas Pelayanan",
+          "at": "2026-12-14T04:20:00.000Z"
+        }
+      ],
+      "feedback": {
+        "rating": 5,
+        "comment": "Respon sangat cepat dan sekarang jalan sudah terang kembali. Terima kasih!",
+        "at": "2026-12-15T13:05:00.000Z"
+      }
+    },
+    {
+      "id": "rep-3",
+      "ticketCode": "MLD-2026-0103",
+      "title": "Saluran drainase tersumbat sampah di dekat jembatan kecil",
+      "category": "Kebersihan & Lingkungan",
+      "village": "Trebungan",
+      "location": "Dusun Barat RT 01 / RW 03 dekat jembatan penghubung",
+      "description": "Tumpukan sampah plastik dan ranting menyumbat aliran drainase sehingga air meluap ke bahu jalan saat hujan turun deras.",
+      "priority": "Tinggi",
+      "status": "Diverifikasi",
+      "visibility": "publik",
+      "anonymous": true,
+      "reporterName": "Warga Anonim",
+      "reporterPhone": "",
+      "source": "chatbot",
+      "imageUrl": null,
+      "supportCount": 16,
+      "createdAt": "2026-12-15T00:50:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z",
+      "timeline": [
+        {
+          "status": "Menunggu",
+          "note": "Laporan dikirim melalui asisten otomatis Si Mandu.",
+          "actor": "Si Mandu Chatbot",
+          "at": "2026-12-15T00:50:00.000Z"
+        },
+        {
+          "status": "Diverifikasi",
+          "note": "Laporan terverifikasi. Koordinasi kerja bakti bersama Pemerintah Desa Trebungan dijadwalkan akhir pekan ini.",
+          "actor": "Petugas Pelayanan",
+          "at": "2026-12-16T06:00:00.000Z"
+        }
+      ],
+      "feedback": null
+    },
+    {
+      "id": "rep-4",
+      "ticketCode": "MLD-2026-0104",
+      "title": "Permohonan kejelasan antrean perekaman KTP-el bagi lansia",
+      "category": "Administrasi Kependudukan",
+      "village": "Campoan",
+      "location": "Loket Pelayanan Terpadu Kecamatan Mlandingan / Dusun Tengah",
+      "description": "Orang tua saya berusia 78 tahun kesulitan datang mengantre lama di kantor kecamatan. Mohon informasi jadwal layanan jemput bola atau jalur prioritas.",
+      "priority": "Sedang",
+      "status": "Selesai",
+      "visibility": "publik",
+      "anonymous": false,
+      "reporterName": "Abdul Rahman",
+      "reporterPhone": "081998877665",
+      "source": "web",
+      "imageUrl": null,
+      "supportCount": 11,
+      "createdAt": "2026-12-10T03:12:00.000Z",
+      "updatedAt": "2026-12-12T08:45:00.000Z",
+      "timeline": [
+        {
+          "status": "Menunggu",
+          "note": "Laporan diterima oleh sistem.",
+          "actor": "Sistem Otomatis",
+          "at": "2026-12-10T03:12:00.000Z"
+        },
+        {
+          "status": "Diverifikasi",
+          "note": "Diteruskan ke Kasi Pelayanan Umum Kecamatan Mlandingan.",
+          "actor": "Petugas Pelayanan",
+          "at": "2026-12-10T04:20:00.000Z"
+        },
+        {
+          "status": "Diproses",
+          "note": "Dijadwalkan layanan perekaman keliling untuk warga lansia dan disabilitas wilayah Desa Campoan.",
+          "actor": "Kasi Pelayanan Umum",
+          "at": "2026-12-11T02:00:00.000Z"
+        },
+        {
+          "status": "Selesai",
+          "note": "Perekaman KTP-el atas nama warga terkait telah selesai dilakukan di kediaman.",
+          "actor": "Petugas Adminduk",
+          "at": "2026-12-12T08:45:00.000Z"
+        }
+      ],
+      "feedback": {
+        "rating": 5,
+        "comment": "Sangat membantu bagi keluarga kami yang memiliki orang tua lansia.",
+        "at": "2026-12-13T09:10:00.000Z"
+      }
+    },
+    {
+      "id": "rep-5",
+      "ticketCode": "MLD-2026-0105",
+      "title": "Tumpukan sampah belum diangkut di tepi lahan kosong",
+      "category": "Kebersihan & Lingkungan",
+      "village": "Sumberanyar",
+      "location": "RT 03 / RW 01 sebelah timur lapangan desa",
+      "description": "Warga mengeluhkan bau tidak sedap akibat tumpukan sampah rumah tangga yang menggunung di lahan kosong dekat permukiman.",
+      "priority": "Sedang",
+      "status": "Menunggu",
+      "visibility": "publik",
+      "anonymous": false,
+      "reporterName": "Dewi Lestari",
+      "reporterPhone": "082133221100",
+      "source": "web",
+      "imageUrl": null,
+      "supportCount": 9,
+      "createdAt": "2026-12-18T09:15:00.000Z",
+      "updatedAt": "2026-12-18T09:15:00.000Z",
+      "timeline": [
+        {
+          "status": "Menunggu",
+          "note": "Laporan diterima dan menunggu verifikasi petugas kecamatan.",
+          "actor": "Sistem Otomatis",
+          "at": "2026-12-18T09:15:00.000Z"
+        }
+      ],
+      "feedback": null
+    },
+    {
+      "id": "rep-6",
+      "ticketCode": "MLD-2026-0106",
+      "title": "Usulan pendataan ulang penerima bantuan sosial lansia kurang mampu",
+      "category": "Kesehatan & Sosial",
+      "village": "Alas Bayur",
+      "location": "Dusun Timur RT 02 / RW 02",
+      "description": "Terdapat beberapa keluarga lansia hidup seorang diri yang belum terdata sebagai penerima bantuan sosial tahun berjalan.",
+      "priority": "Tinggi",
+      "status": "Diproses",
+      "visibility": "publik",
+      "anonymous": false,
+      "reporterName": "M. Yusuf",
+      "reporterPhone": "087712349876",
+      "source": "web",
+      "imageUrl": null,
+      "supportCount": 21,
+      "createdAt": "2026-12-14T04:05:00.000Z",
+      "updatedAt": "2026-12-17T02:40:00.000Z",
+      "timeline": [
+        {
+          "status": "Menunggu",
+          "note": "Laporan diterima oleh sistem.",
+          "actor": "Sistem Otomatis",
+          "at": "2026-12-14T04:05:00.000Z"
+        },
+        {
+          "status": "Diverifikasi",
+          "note": "Berkas awal diterima dan dicocokkan dengan data DTKS Desa Alas Bayur.",
+          "actor": "Petugas Kesra",
+          "at": "2026-12-16T07:22:00.000Z"
+        },
+        {
+          "status": "Diproses",
+          "note": "Operator desa bersama pendamping PKH sedang melakukan verifikasi lapangan.",
+          "actor": "Petugas Kesra",
+          "at": "2026-12-17T02:40:00.000Z"
+        }
+      ],
+      "feedback": null
+    },
+    {
+      "id": "rep-7",
+      "ticketCode": "MLD-2026-0107",
+      "title": "Parkir kendaraan bermotor menghambat akses keluar masuk sekolah",
+      "category": "Ketertiban & Keamanan",
+      "village": "Sumber Pinang",
+      "location": "Depan gerbang sekolah dasar Dusun Krajan saat jam pulang sekolah",
+      "description": "Pada jam pulang sekolah sering terjadi penumpukan kendaraan yang parkir sembarangan sehingga membahayakan keselamatan siswa.",
+      "priority": "Rendah",
+      "status": "Selesai",
+      "visibility": "publik",
+      "anonymous": true,
+      "reporterName": "Warga Anonim",
+      "reporterPhone": "",
+      "source": "chatbot",
+      "imageUrl": null,
+      "supportCount": 12,
+      "createdAt": "2026-12-04T05:30:00.000Z",
+      "updatedAt": "2026-12-11T03:00:00.000Z",
+      "timeline": [
+        {
+          "status": "Menunggu",
+          "note": "Laporan dikirim melalui asisten otomatis Si Mandu.",
+          "actor": "Si Mandu Chatbot",
+          "at": "2026-12-04T05:30:00.000Z"
+        },
+        {
+          "status": "Diverifikasi",
+          "note": "Diteruskan ke Kasi Trantib Kecamatan Mlandingan.",
+          "actor": "Petugas Pelayanan",
+          "at": "2026-12-06T01:45:00.000Z"
+        },
+        {
+          "status": "Diproses",
+          "note": "Koordinasi dengan pihak sekolah dan Babinkamtibmas untuk penertiban area parkir.",
+          "actor": "Kasi Trantib",
+          "at": "2026-12-08T06:20:00.000Z"
+        },
+        {
+          "status": "Selesai",
+          "note": "Telah dipasang rambu imbauan dan penataan ulang titik antar-jemput bersama pihak sekolah.",
+          "actor": "Kasi Trantib",
+          "at": "2026-12-11T03:00:00.000Z"
+        }
+      ],
+      "feedback": {
+        "rating": 4,
+        "comment": "Sudah jauh lebih tertib saat jam pulang sekolah.",
+        "at": "2026-12-12T10:15:00.000Z"
+      }
+    },
+    {
+      "id": "rep-8",
+      "ticketCode": "MLD-2026-0108",
+      "title": "Aspirasi penambahan jadwal pelatihan UMKM digital untuk pemuda desa",
+      "category": "Lainnya & Aspirasi",
+      "village": "Mlandingan Kulon",
+      "location": "Pendopo Kantor Kecamatan Mlandingan",
+      "description": "Banyak pelaku usaha rumahan di Mlandingan membutuhkan pendampingan pemasaran online, pengemasan produk, dan pengurusan NIB.",
+      "priority": "Rendah",
+      "status": "Diverifikasi",
+      "visibility": "publik",
+      "anonymous": false,
+      "reporterName": "Rina Kusuma",
+      "reporterPhone": "085645671234",
+      "source": "web",
+      "imageUrl": null,
+      "supportCount": 27,
+      "createdAt": "2026-12-16T08:00:00.000Z",
+      "updatedAt": "2026-12-18T03:30:00.000Z",
+      "timeline": [
+        {
+          "status": "Menunggu",
+          "note": "Aspirasi warga diterima oleh sistem.",
+          "actor": "Sistem Otomatis",
+          "at": "2026-12-16T08:00:00.000Z"
+        },
+        {
+          "status": "Diverifikasi",
+          "note": "Aspirasi telah dicatat sebagai bahan perencanaan forum Musrenbang Kecamatan berikutnya.",
+          "actor": "Sekretaris Kecamatan",
+          "at": "2026-12-18T03:30:00.000Z"
+        }
+      ],
+      "feedback": null
+    }
+  ],
+  "chatLogs": [
+    {
+      "id": "chat-40a759da",
+      "intent": "lapor_batal",
+      "message": "batal",
+      "at": "2026-12-19T13:19:37.848Z"
+    },
+    {
+      "id": "chat-fca631ab",
+      "intent": "lapor_mulai",
+      "message": "Buat laporan pengaduan",
+      "at": "2026-12-19T13:19:31.731Z"
+    },
+    {
+      "id": "chat-96099579",
+      "intent": "cek_status",
+      "message": "MLD-2026-0110",
+      "at": "2026-12-19T13:18:19.711Z"
+    },
+    {
+      "id": "chat-156ce424",
+      "intent": "lapor_sukses",
+      "message": "MLD-2026-0110 - Infrastruktur & Jalan",
+      "at": "2026-12-19T13:15:37.838Z"
+    },
+    {
+      "id": "chat-49529167",
+      "intent": "lapor_mulai",
+      "message": "Buat laporan pengaduan",
+      "at": "2026-12-19T13:14:12.327Z"
+    },
+    {
+      "id": "chat-a37752d9",
+      "intent": "lapor_mulai",
+      "message": "Buat laporan pengaduan",
+      "at": "2026-12-19T13:11:27.754Z"
+    },
+    {
+      "id": "chat-b506d80f",
+      "intent": "statistik",
+      "message": "laporan di desa Selomukti",
+      "at": "2026-12-19T13:11:27.158Z"
+    },
+    {
+      "id": "chat-414cb7ee",
+      "intent": "statistik",
+      "message": "Statistik laporan",
+      "at": "2026-12-19T13:11:17.178Z"
+    },
+    {
+      "id": "chat-4ce70bde",
+      "intent": "lapor_batal",
+      "message": "batal",
+      "at": "2026-12-19T13:08:49.734Z"
+    },
+    {
+      "id": "chat-998778fa",
+      "intent": "lapor_mulai",
+      "message": "Statistik laporan",
+      "at": "2026-12-19T13:08:26.282Z"
+    },
+    {
+      "id": "chat-33d96a5c",
+      "intent": "cek_status",
+      "message": "MLD-2026-0102",
+      "at": "2026-12-19T13:07:53.722Z"
+    },
+    {
+      "id": "chat-7256c1f8",
+      "intent": "faq_ktp",
+      "message": "Syarat buat KTP-el dan KK",
+      "at": "2026-12-19T13:07:53.134Z"
+    },
+    {
+      "id": "chat-1",
+      "intent": "cek_status",
+      "message": "Cek status MLD-2026-0101",
+      "at": "2026-12-18T02:15:00.000Z"
+    },
+    {
+      "id": "chat-2",
+      "intent": "faq_ktp",
+      "message": "Syarat buat KTP baru apa saja?",
+      "at": "2026-12-18T03:42:00.000Z"
+    },
+    {
+      "id": "chat-3",
+      "intent": "faq_jam",
+      "message": "Jam buka kantor kecamatan",
+      "at": "2026-12-19T01:05:00.000Z"
+    },
+    {
+      "id": "chat-4",
+      "intent": "lapor_mulai",
+      "message": "Mau lapor jalan rusak",
+      "at": "2026-12-19T04:20:00.000Z"
+    }
+  ]
+}

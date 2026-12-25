@@ -1,0 +1,12 @@
+{
+  "name": "sipemandu-mlandingan",
+  "version": "1.0.0",
+  "description": "Aplikasi Pelaporan dan Pengaduan Masyarakat Kecamatan Mlandingan dengan Fitur Chatbot Layanan Otomatis",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
